@@ -10,7 +10,7 @@ from reachy_mini.utils import create_head_pose
 
 
 def main():
-    with ReachyMini() as mini:
+    with ReachyMini(use_sim=True, media_backend="default_no_video") as mini:
         print("Connected to simulation!")
 
         print("Looking up with a tilt...")
